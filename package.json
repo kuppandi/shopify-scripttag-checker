@@ -1,0 +1,13 @@
+{
+  "name": "shopify-scripttag-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & parser to check Shopify storefronts for ScriptTags and active App Embeds before the March 1, 2027 shutdown.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "shopify-scripttag-checker": "./cli.mjs" },
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "homepage": "https://shearpin.dev/scripttag-checker",
+  "repository": { "type": "git", "url": "https://github.com/kuppandi/shopify-scripttag-checker.git" },
+  "keywords": ["shopify", "scripttag", "theme-app-extension", "app-embed", "migration"]
+}
